@@ -1,0 +1,24 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.hero_section{
+    background-image: url('/background.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+
+}
+.image1 , .image3{
+    height: 400px; 
+    width: auto;
+}
+
+.column2{
+    margin-top: 200px;
+    margin-left:-50px;
+}
+
+
+
+

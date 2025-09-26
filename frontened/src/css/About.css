@@ -1,0 +1,11 @@
+.about{
+    margin-top: -70px;
+}
+
+.about > h1{
+    margin-bottom: 30px;
+}
+
+.about >p{
+    margin-bottom: 20px;
+}
